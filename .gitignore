@@ -38,3 +38,7 @@ __screenshots__/
 # .env files
 .env
 .env.*
+
+# Playwright
+test-results/
+playwright-report/

@@ -1,0 +1,10 @@
+{
+  "extends": "@tsconfig/node26/tsconfig.json",
+  "include": ["./**/*"],
+  "compilerOptions": {
+    // Playwright runs the test in Node.js, but the callbacks passed to page.evaluate() run in the
+    // browser, so they need the DOM types as well.
+    "lib": ["es2025", "ESNext.Collection", "ESNext.Temporal", "DOM"],
+    "noEmit": true
+  }
+}
