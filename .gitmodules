@@ -1,0 +1,4 @@
+[submodule "ui-core"]
+	path = ui-core
+	url = https://github.com/ttc-troelant/ui-core.git
+	branch = main
