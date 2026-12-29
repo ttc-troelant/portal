@@ -1,0 +1,12 @@
+# Response headers for every page, applied by Netlify. Tested in src/__tests__/securityHeaders.spec.ts.
+# Fonts and icons are self-hosted, so no third party is allowed in the policy.
+# TEMPORARY: style-src allows 'unsafe-inline' because PrimeVue injects <style> tags at runtime.
+# Remove it together with PrimeVue in milestone P1 (the test then fails until it is removed).
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://api.ttctroelant.be; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: no-referrer
+  Strict-Transport-Security: max-age=31536000
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Cross-Origin-Opener-Policy: same-origin
